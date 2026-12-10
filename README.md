@@ -1,8 +1,8 @@
 # Glas
 
-**Dictation for macOS in Serbian, in the app you are already using.**
+**Dictation for macOS in Croatian/Serbian, in the app you are already using.**
 
-"Glas" means "voice" in Serbian.
+"Glas" means "voice" in Croatian/Serbian.
 
 > The source code is private. This page explains why the app exists and how I approached it.
 
@@ -20,14 +20,14 @@ It worked. Glas is now one of the apps I use every day.
 
 **One key, no new window.** Dictation should not interrupt work. I press a key, speak and press it again, and the text goes where I was already writing.
 
-**Made for my language.** The text comes out in Serbian Latin script, and a personal vocabulary helps with names and technical terms.
+**Made for my language.** The text comes out in Croatian/Serbian, in Latin script, and a personal vocabulary helps with names and technical terms.
 
 **Stay out of the way.** A small indicator shows when Glas is listening. The microphone is off until I start dictating.
 
 ## What it does
 
 - Dictates into other macOS apps with one key
-- Writes Serbian in Latin script
+- Writes Croatian/Serbian in Latin script
 - Supports a personal vocabulary
 - Shows its state in a small indicator
 - Can keep a history, if the user turns it on
